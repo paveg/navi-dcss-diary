@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="619" height="304" viewBox="0 0 619 304">
+<rect width="619" height="304" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Welcome, Navi the Hill Orc Fighter.</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">You have a choice of weapons.</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> a - rapier                        (+0 apt)</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> b - flail                         (+1 apt)</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> c - war axe                       (+3 apt)</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> d - trident                       (+1 apt)</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> e - long sword                    (+1 apt)</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> f - unarmed                       (+1 apt)</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">+ - Recommended random choice  * - Random weapon</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">% - List aptitudes             Bksp - Return to character menu</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">? - Help</text>
+</svg>
