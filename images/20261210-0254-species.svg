@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="792" height="444" viewBox="0 0 792 444">
+<rect width="792" height="444" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Welcome, Navi. Please select your species.</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Simple                    Intermediate              Advanced</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">a - Hill Orc              j - Human                 s - Vine Stalker</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">b - Minotaur              k - Kobold                t - Vampire</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">c - Merfolk               l - Demonspawn            u - Demigod</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">d - Gargoyle              m - Djinni                v - Formicid</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">e - Palentonga            n - Spriggan              w - Naga</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">f - Draconian             o - Tengu                 x - Octopode</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">g - Troll                 p - Deep Elf              y - Felid</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">h - Ghoul                 q - Ogre                  z - Barachi</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">i - Gnoll                 r - Deep Dwarf            A - Mummy</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Hill Orcs are skilled in close combat, and often dabble in offensive magic. Only</text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">they may worship the Orc god Beogh.</text>
+<text x="12" y="347" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="367" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">+ - Recommended species                   * - Random species</text>
+<text x="12" y="387" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"># - Recommended character                 ! - Random character</text>
+<text x="12" y="407" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">% - List aptitudes                    Space - Pick background first</text>
+<text x="12" y="427" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">? - Help</text>
+</svg>
