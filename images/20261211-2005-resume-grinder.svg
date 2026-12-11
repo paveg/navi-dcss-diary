@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="782" height="684" viewBox="0 0 782 684">
+<rect width="782" height="684" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">                         #.......    Navi the Skirmisher</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">                         #.####..    Hill Orc</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">                    #    #.# #..#    Health: 41/41     ========================</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">                    #.   #.# #...    Magic:  4/4       ========================</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">               ###   .####.# #.#.    AC:  7            Str: 20</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.# #..    ..##.###.##    EV:  9            Int: 8</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.#.#.#    #.##.#&gt;....    SH:  4            Dex: 10</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.#.#&lt;######.##.#....#    XL:  4 Next: 33%  Place: Dungeon:3</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.# 5.................    Noise: ---------  Time: 2499.8 (0.0)</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.# #.######.##.......    a) +0 war axe</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">           #.# #@#  ##...###.....    Nothing quivered</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        ####.###.####.....###...#</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        #..........#.......###.##</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">     #  #.##.###.#...)......##.#     5   Grinder</text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">     #.##.##.###.#..........##(#</text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">     #....................#.##.#</text>
+<text x="12" y="347" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">     ####.##.#####..##...##.##.#</text>
+<text x="12" y="367" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        #.##.#   #..####.......#</text>
+<text x="12" y="387" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        #.##.#####..#  ####.####</text>
+<text x="12" y="407" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        #.##........#     #.#####</text>
+<text x="12" y="427" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">        #.########.##     #......</text>
+<text x="12" y="447" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="467" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="487" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="507" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="527" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="547" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="567" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="587" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="607" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="627" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> Level annotation: Grinder</text>
+<text x="12" y="647" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> Welcome back, Navi the Hill Orc Fighter.</text>
+<text x="12" y="667" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_Press ? for a list of commands and other information.</text>
+</svg>
