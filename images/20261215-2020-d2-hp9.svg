@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="782" height="804" viewBox="0 0 782 804">
+<rect width="782" height="804" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">    #######.#+#######                Navi the Ducker</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">    ................#                Gnoll</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">    &gt;#####..........#                Health: 9/31      ======------------------</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         +..........#                Magic:  3/4       ==================------</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         #..........#                AC:  4            Str: 15</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         #....%.....#                EV: 14            Int: 7</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         #..........#                SH:  0            Dex: 13</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         #.......[..########         XL:  3 Next: 45%  Place: Dungeon:2</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         ##+#..............#         Noise: ---------  Time: 1112.1 (1.0)</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">       {    #.##.#########.#         a) +0 war axe</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">            #+#(@..%....#            Throw: 2 throwing nets</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         ......########.#            Fly</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         ......</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         .....</text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         .....</text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         ....             {</text>
+<text x="12" y="347" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">         ....             {</text>
+<text x="12" y="367" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="387" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="407" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="427" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="447" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="467" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="487" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="507" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="527" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="547" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="567" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="587" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="607" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="627" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_* * * LOW HITPOINT WARNING * * *</text>
+<text x="12" y="647" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> You completely miss the frilled lizard. You bite the frilled lizard.</text>
+<text x="12" y="667" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> You kill the frilled lizard!</text>
+<text x="12" y="687" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_The adder closely misses you.</text>
+<text x="12" y="707" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> You slash the adder!</text>
+<text x="12" y="727" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_You kill the adder!</text>
+<text x="12" y="747" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_Your Invocations skill increases to level 1!</text>
+<text x="12" y="767" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> Things that are here:</text>
+<text x="12" y="787" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">_an adder corpse; a frilled lizard corpse</text>
+</svg>
