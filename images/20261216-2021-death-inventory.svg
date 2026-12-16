@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="427" height="324" viewBox="0 0 427 324">
+<rect width="427" height="324" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Inventory: 8/52 slots</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Hand Weapons</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> a - a +0 club (weapon)</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Armour</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> b - a +0 leather armour (worn)</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Wands</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> c - a wand of flame (9) (quivered)</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> d - a wand of charming (15)</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Scrolls</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> f - a scroll of enchant armour {unknown}</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Potions</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> g - a potion of curing {unknown}</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> h - a potion of attraction {unknown}</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Miscellaneous</text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> e - a piece from Xom&#x27;s chessboard (15/15)</text>
+</svg>
