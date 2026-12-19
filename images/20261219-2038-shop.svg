@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="734" height="824" viewBox="0 0 734 824">
+<rect width="734" height="824" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Welcome to Hefeisy&#x27;s Magic Scroll Emporium! What would you like to do?</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> a -   75 gold   a scroll of enchant weapon (unknown)</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> b -   35 gold   a scroll of fear (unknown)</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> c -   75 gold   a scroll of holy word</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> d -   20 gold   a scroll of identify</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> e -   20 gold   a scroll of identify</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> f -   20 gold   a scroll of identify</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> g -   10 gold   a scroll of noise</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> h -   30 gold   a scroll of teleportation</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="347" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="367" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="387" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="407" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="427" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="447" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="467" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="487" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="507" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="527" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="547" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="567" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="587" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="607" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="627" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="647" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="667" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="687" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="707" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="727" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="747" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"></text>
+<text x="12" y="767" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">You have 214 gold pieces.</text>
+<text x="12" y="787" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">[Esc] exit          [!] buy|examine items  [a-h] select item for purchase</text>
+<text x="12" y="807" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">[/] sort (type)     [Enter] make purchase  [A-H] put item on shopping list</text>
+</svg>
