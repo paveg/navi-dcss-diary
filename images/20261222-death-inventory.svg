@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="446" height="404" viewBox="0 0 446 404">
+<rect width="446" height="404" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Inventory: 12/52 slots</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Hand Weapons</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> a - a +1 war axe (weapon)</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Missiles</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> d - a throwing net (quivered)</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Armour</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> b - a +1 scale mail (worn)</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> c - a +1 buckler (worn)</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Jewellery</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> n - a ring of poison resistance (left hand)</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> o - a ring of willpower (right hand)</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Scrolls</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> f - 2 scrolls of magic mapping</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> g - a scroll of identify</text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Potions</text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> h - 2 potions of mutation</text>
+<text x="12" y="347" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> i - a potion of degeneration</text>
+<text x="12" y="367" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> l - a potion of magic</text>
+<text x="12" y="387" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> m - a potion of flight</text>
+</svg>
