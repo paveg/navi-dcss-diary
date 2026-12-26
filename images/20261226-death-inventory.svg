@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="388" height="344" viewBox="0 0 388 344">
+<rect width="388" height="344" fill="#0c0c10"/>
+<text x="12" y="27" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Inventory: 11/52 slots</text>
+<text x="12" y="47" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Hand Weapons</text>
+<text x="12" y="67" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> a - a +0 vorpal trident (weapon)</text>
+<text x="12" y="87" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Armour</text>
+<text x="12" y="107" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> b - a +0 scale mail (worn)</text>
+<text x="12" y="127" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> c - a +0 buckler (worn)</text>
+<text x="12" y="147" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Jewellery</text>
+<text x="12" y="167" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> g - a +6 ring of intelligence</text>
+<text x="12" y="187" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> i - a ring of protection from fire</text>
+<text x="12" y="207" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> k - an amulet of guardian spirit</text>
+<text x="12" y="227" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve">Potions</text>
+<text x="12" y="247" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> f - 2 potions of mutation</text>
+<text x="12" y="267" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> h - a potion of flight {unknown}</text>
+<text x="12" y="287" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> j - a potion of heal wounds {unknown}</text>
+<text x="12" y="307" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> l - a potion of curing {unknown}</text>
+<text x="12" y="327" font-family="monospace" font-size="16" fill="#dcdcd2" xml:space="preserve"> m - a potion of brilliance {unknown}</text>
+</svg>
