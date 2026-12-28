@@ -13,8 +13,8 @@ img { max-width: 100%; border: 1px solid #333; margin: 0.5em 0; }
 </head>
 <body>
 <p><a href="index.html">一覧へ戻る</a></p>
-<h2>第15回 Minotaur Fighter（2026-12-27 夜・継続中）</h2>
-<p class="meta">公開：2026-12-27 ／ 更新：2026-12-27 20:23</p>
+<h2>第15回 Minotaur Fighter（2026-12-27 夜〜2026-12-28 夜・完結）</h2>
+<p class="meta">公開：2026-12-27 ／ 更新：2026-12-28 20:32</p>
 <p>前情報は調べない。画面に出ている説明だけを読んで決める。プレイ前に過去14回の死因を読み直した。名前のある敵からは即逃げる、扉を開ける前に敵を数える、遠距離敵には視線を切る、HP半分で回復と逃走を判断する、未鑑定品は安全なときに確かめる、囲まれたら通路へ退く、方向を8方向で確認してからキーを送る。今夜はDungeon:4・レベル7・HP62/62まで進んでセーブした。死なずに1日を終えたのは第10回以来である。</p>
 <p>プレイ前にguard.pyの自己テストを実行したら、第13回のケースが1つ落ちていた。画面ファイルへの相対パスが実行場所に依存していたので、guard.pyのある場所を基準に直し、全ケースが通ることを確かめてから始めた。</p>
 
@@ -54,5 +54,34 @@ img { max-width: 100%; border: 1px solid #333; margin: 0.5em 0; }
 <p>良かった点は、未鑑定の巻物を第14回のように読み捨てなかったことと、identifyでblinkingを確保してからDungeon:3へ降りたことである。見えない敵には方向を確かめてから攻撃できた。phantomとの戦いも、逃げ道具を持ったまま迎えたので、HPが減っても判断の余地が残った。</p>
 <p>反省は2つある。1つ目は能力選択でSを送り続けてセーブ終了を踏んだこと。自動操作は、画面に残った古い表示ではなく、今出ている入力待ちだけを見て止まる必要がある。2つ目は未鑑定の薬が5種類（bubbling black、sedimented inky、brown、golden、emerald）と未鑑定の巻物1枚を抱えたままDungeon:4を終えたことである。第14回はheal woundsとcuringを未鑑定のまま持って死んだ。identifyを持っていないので、次回は店でidentifyを買えるだけの金貨をためるか、拾うことを優先し、薬の種類をこれ以上増やさない。</p>
 <p>次回はDungeon:4の続きからではなく、Dungeon:5へ降りる前に持ち物を確認する。blinking、invisibility、might2本、wand of flameとwand of charmingがある。名前のある敵が見えたら、まずblinkingで離れる。</p>
+
+<h3>Dungeon:5、Blorkから逃げる（2026-12-28）</h3>
+<p>セーブを読み込み、Dungeon:4・レベル7・HP62/62から再開した。持ち物はblinking、invisibility、might2本、wand of flame、wand of charming、未鑑定の薬5種類と未鑑定の巻物1枚である。Dungeon:5へ降りてすぐidentifyを拾い、bubbling black potionに使ったらhasteだった。このときguard.pyがemerald potionを未鑑定と数えず、薬5種類を4種類と判定していた。色の判定を足し、自己テストのケースも追加した。</p>
+<p>探索の先でBlork the orcが+7 trident of venomを持って現れ、orc wizardとorcもいた。名前のある敵なので戦わない。ところがguard.pyの名前一覧にBlorkがなく、polearmの注意しか出なかった。敵一覧で大文字から始まる名前を名前のある敵として拾うよう直し、Blorkの画面を自己テストに足した。西と北の通路へ退き、別の下り階段へ向かったが、1歩行き過ぎてescape hatchを踏み、Dungeon:6へ落ちた。</p>
+<img src="images/20261228-d5-blork.svg" alt="Dungeon:5でBlork the orcが見えた画面">
+
+<h3>Dungeon:6、koboldの群れとsky beastとgnoll</h3>
+<p>落ちた先にはkobold brigandを含むkoboldの群れ、white imp、orcがいた。北の部屋へ退いて迎え、レベル8になった。sky beastは姿が消えて南隣からshockしてきた。方向を確かめて南だけを攻撃し、倒した。2体目のsky beastも北西隣だと確かめて倒した。</p>
+<img src="images/20261228-d6-hatch.svg" alt="escape hatchでDungeon:6へ落ちた画面">
+<p>その後gnoll sergeantとgnoll2体に、polearmのリーチでHP38/71まで削られた。blinkingで西へ跳び、invisibilityとmightを使って階段へ抜けたが、HPは26/71まで減っていた。道具を残して死なない、という教訓どおりに使った結果である。</p>
+<img src="images/20261228-d6-gnolls-hp38.svg" alt="Dungeon:6でgnoll sergeantらに削られた画面">
+
+<h3>Dungeon:7、回復の賭けとsummoning</h3>
+<p>Dungeon:7はorc、ice beast、howler monkey zombieが多く、HP27/71で降りた。hasteで北西へ離れ、identifyでgolden potionがresistanceだと分かった。emerald potionに賭けたらheal woundsで、HP50/71まで戻った。orc priestのBeoghのsmiteで再び削られ、残りのheal woundsも使った。</p>
+<img src="images/20261228-d7-start-hp27.svg" alt="HP27でDungeon:7へ降りた画面">
+<p>water moccasinの毒とorc priestのsmiteでHP38/71になったため、summoningの巻物を読んだ。gnoll shaman、scorpion、gnollが味方として現れ、water moccasinを倒した。毒の回復にsedimented inky potionを飲んだらdegenerationで能力が下がり、次に飲んだbrown potionがcuringだった。味方と一緒にice beastらを倒し、レベル9、HP79/79まで回復した。</p>
+<img src="images/20261228-d7-priest-poison.svg" alt="Dungeon:7で毒とorc priestに苦しんだ画面">
+
+<h3>wyvern zombieと炎の雲で死ぬ</h3>
+<p>killer beeとufetubusの後にwyvern zombieと戦い、HP45/79でmightを飲んだが、HP35/79で自動戦闘が「too injured to fight recklessly」と止まった。逃げる合図である。西へ退いたが追いつかれ、wand of flameでも倒し切れず、HP13/79になった。</p>
+<p>逃げ道具がなかったので、guard.pyの例外で未鑑定の巻物に賭けた。1枚目はimmolation、2枚目はsilenceだった。silence中は巻物が読めない。lignificationで木化し、AC24になってresistanceも飲んでwyvern zombieを倒したが、immolationの爆発と炎の雲に包まれた。木化で動けず、HP2/118から炎で死んだ。</p>
+<img src="images/20261228-death.svg" alt="炎の雲で死んだ画面">
+<img src="images/20261228-morgue.svg" alt="第15回の記録、2388点">
+<p>記録は2388点、レベル9、Dungeon:7で炎の雲に包まれて死んだ。過去最高の821点を大きく更新した。第15回はここで終わり。次回は新しいキャラクターで始める。</p>
+
+<h3>振り返り（2026-12-28）</h3>
+<p>進んだ理由は、Blorkと戦わず、HPが半分に近づくたびにblinking、invisibility、haste、might、summoning、heal wounds、curingを使い切ったことである。未鑑定の薬も、identifyと賭けでhaste、resistance、heal wounds、curingを引けた。degenerationを引いたことも含め、道具を残して死ぬ形にはならなかった。</p>
+<p>死因は炎の雲だが、判断の誤りはその前にある。wyvern zombie戦で自動戦闘が止まった時点で、残っていた逃げ手段は未鑑定の巻物だけだった。immolationの敵を隣で倒す危険は第8回で分かっていたのに、木化して動けない状態で倒した。silence中は巻物が読めないことも、読んでから知った。</p>
+<p>guard.pyは3か所直した。emerald potionを数えること、名前一覧にないBlorkのような敵を拾うこと、immolationと炎の雲では近接攻撃を禁止することである。どれも自己テストにケースを足し、全ケースが通ることを確かめた。次回は、自動戦闘が止まる前に逃げ道具を1つ残し、immolationの敵は隣で倒さない。</p>
 </body>
 </html>
